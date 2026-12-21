@@ -1,0 +1,78 @@
+category,final_label,best_match,similarity,margin,review_note
+compromised_card,fraud,fraud,0.691,0.167,Possible unauthorized use. Specialist review.
+transaction_charged_twice,billing,billing,0.669,0.228,"Fee, duplicate charge or incorrect amount/rate applied."
+card_not_working,card_issue,card_issue,0.658,0.300,Card activation or use failure.
+declined_card_payment,card_issue,card_issue,0.612,0.114,Card activation or use failure.
+contactless_not_working,card_issue,card_issue,0.601,0.324,Card activation or use failure.
+extra_charge_on_statement,billing,billing,0.588,0.251,"Fee, duplicate charge or incorrect amount/rate applied."
+reverted_card_payment?,unsupported,billing,0.571,0.022,Reversal status is outside the fee and error scope.
+card_payment_fee_charged,billing,billing,0.560,0.136,"Fee, duplicate charge or incorrect amount/rate applied."
+transfer_fee_charged,billing,billing,0.557,0.202,"Fee, duplicate charge or incorrect amount/rate applied."
+direct_debit_payment_not_recognised,fraud,billing,0.540,0.036,Possible unauthorized use. Specialist review.
+cash_withdrawal_not_recognised,fraud,fraud,0.527,0.113,Possible unauthorized use. Specialist review.
+card_payment_wrong_exchange_rate,billing,billing,0.526,0.298,"Fee, duplicate charge or incorrect amount/rate applied."
+lost_or_stolen_card,fraud,card_issue,0.523,0.025,Card security risk. Prioritize specialist review over replacement.
+card_payment_not_recognised,fraud,billing,0.522,0.024,Possible unauthorized use. Specialist review.
+activate_my_card,card_issue,card_issue,0.519,0.178,Card activation or use failure.
+card_swallowed,card_issue,card_issue,0.512,0.093,ATM retained the card. Prioritize card security review.
+cash_withdrawal_charge,billing,billing,0.510,0.075,"Fee, duplicate charge or incorrect amount/rate applied."
+declined_cash_withdrawal,card_issue,card_issue,0.494,0.090,Declined ATM transaction treated as a card-use failure.
+pending_card_payment,unsupported,card_issue,0.486,0.083,Service outside the four defined support areas.
+card_arrival,unsupported,card_issue,0.466,0.115,Service outside the four defined support areas.
+virtual_card_not_working,card_issue,card_issue,0.459,0.220,Card activation or use failure.
+failed_transfer,unsupported,billing,0.451,0.069,Service outside the four defined support areas.
+order_physical_card,unsupported,card_issue,0.449,0.130,Service outside the four defined support areas.
+card_about_to_expire,unsupported,card_issue,0.448,0.162,Service outside the four defined support areas.
+card_acceptance,unsupported,card_issue,0.447,0.069,Service outside the four defined support areas.
+wrong_exchange_rate_for_cash_withdrawal,billing,billing,0.443,0.195,"Fee, duplicate charge or incorrect amount/rate applied."
+cancel_transfer,unsupported,billing,0.437,0.144,Service outside the four defined support areas.
+pin_blocked,account_access,account_access,0.417,0.036,Lockout recovery. Check card PIN vs app passcode before routing.
+lost_or_stolen_phone,fraud,fraud,0.415,0.060,"Possible account exposure. Specialist review, even without confirmed fraud."
+beneficiary_not_allowed,unsupported,billing,0.413,0.021,Service outside the four defined support areas.
+declined_transfer,unsupported,billing,0.411,0.096,Service outside the four defined support areas.
+card_linking,unsupported,card_issue,0.407,0.132,Linking and reactivation mixed. Inspect recovered card cases.
+wrong_amount_of_cash_received,billing,billing,0.401,0.036,Cash received differs from amount debited.
+Refund_not_showing_up,unsupported,billing,0.398,0.103,Service outside the four defined support areas.
+request_refund,unsupported,billing,0.398,0.113,Generic refund requests excluded. Inspect incorrect charge examples.
+top_up_by_bank_transfer_charge,unsupported,billing,0.396,0.121,Service outside the four defined support areas.
+transfer_not_received_by_recipient,unsupported,billing,0.394,0.033,Service outside the four defined support areas.
+visa_or_mastercard,unsupported,card_issue,0.390,0.086,Service outside the four defined support areas.
+top_up_by_card_charge,unsupported,billing,0.389,0.028,Service outside the four defined support areas.
+topping_up_by_card,unsupported,card_issue,0.385,0.029,Service outside the four defined support areas.
+passcode_forgotten,account_access,account_access,0.385,0.126,Login or passcode recovery.
+terminate_account,unsupported,account_access,0.383,0.085,Account closure is separate from login recovery.
+atm_support,unsupported,card_issue,0.373,0.020,"ATM availability, not a failed withdrawal."
+getting_spare_card,unsupported,card_issue,0.370,0.062,Service outside the four defined support areas.
+verify_source_of_funds,unsupported,fraud,0.370,0.105,Service outside the four defined support areas.
+pending_cash_withdrawal,unsupported,fraud,0.368,0.005,Pending status alone does not indicate unauthorized use.
+supported_cards_and_currencies,unsupported,card_issue,0.365,0.048,Service outside the four defined support areas.
+age_limit,unsupported,account_access,0.363,0.102,Eligibility is outside login support.
+top_up_failed,unsupported,card_issue,0.359,0.065,Service outside the four defined support areas.
+why_verify_identity,unsupported,fraud,0.343,0.027,Service outside the four defined support areas.
+balance_not_updated_after_bank_transfer,unsupported,billing,0.342,0.052,Service outside the four defined support areas.
+disposable_card_limits,unsupported,card_issue,0.341,0.026,Product restrictions. Inspect examples mentioning failed payments.
+balance_not_updated_after_cheque_or_cash_deposit,unsupported,billing,0.337,0.032,Service outside the four defined support areas.
+get_disposable_virtual_card,unsupported,card_issue,0.331,0.059,Service outside the four defined support areas.
+card_delivery_estimate,unsupported,card_issue,0.322,0.114,Service outside the four defined support areas.
+country_support,unsupported,card_issue,0.321,0.095,Service outside the four defined support areas.
+top_up_reverted,unsupported,billing,0.319,0.064,Service outside the four defined support areas.
+get_physical_card,unsupported,card_issue,0.317,0.070,Sample messages ask about PIN setup despite category name.
+exchange_charge,unsupported,billing,0.311,0.165,Service outside the four defined support areas.
+pending_transfer,unsupported,billing,0.311,0.043,Service outside the four defined support areas.
+verify_my_identity,unsupported,fraud,0.306,0.034,Service outside the four defined support areas.
+transfer_into_account,unsupported,account_access,0.301,0.004,Service outside the four defined support areas.
+getting_virtual_card,unsupported,card_issue,0.301,0.107,Service outside the four defined support areas.
+unable_to_verify_identity,unsupported,card_issue,0.296,0.021,Identity verification is separate from login recovery.
+apple_pay_or_google_pay,unsupported,card_issue,0.293,0.019,Service outside the four defined support areas.
+top_up_by_cash_or_cheque,unsupported,billing,0.238,0.014,Service outside the four defined support areas.
+change_pin,unsupported,card_issue,0.237,0.027,"Routine PIN change, no lockout."
+edit_personal_details,unsupported,account_access,0.225,0.047,Service outside the four defined support areas.
+pending_top_up,unsupported,card_issue,0.223,0.032,Service outside the four defined support areas.
+verify_top_up,unsupported,card_issue,0.219,0.008,Service outside the four defined support areas.
+transfer_timing,unsupported,fraud,0.218,0.015,Service outside the four defined support areas.
+receiving_money,unsupported,billing,0.199,0.001,Service outside the four defined support areas.
+exchange_rate,unsupported,billing,0.197,0.130,"Rate enquiry, no disputed charge."
+exchange_via_app,unsupported,billing,0.186,0.097,Service outside the four defined support areas.
+fiat_currency_support,unsupported,billing,0.169,0.003,Service outside the four defined support areas.
+automatic_top_up,unsupported,account_access,0.122,0.055,Service outside the four defined support areas.
+top_up_limits,unsupported,account_access,0.096,0.012,Service outside the four defined support areas.
